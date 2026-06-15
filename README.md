@@ -33,7 +33,7 @@ ShipDecKK/
 ├── Documentation & Fig File/      # Design mockups and design files
 ├── AboutUs.html                   # About Us page
 ├── Gallery.html                   # Vessel gallery and filtering interface
-├── Home.html                      # Landing page with carousel and highlights
+├── index.html                     # Landing page with carousel and highlights (formerly Home.html)
 ├── Services.html                  # Services and features description
 ├── Subscribe.html                 # Subscription form page
 ├── script.js                      # Carousel, filtering, and form validation logic
@@ -45,10 +45,10 @@ ShipDecKK/
 
 ## Getting Started
 
-To run this project locally, simply clone this repository and open the `Home.html` file in any modern web browser:
+To run this project locally, simply clone this repository and open the `index.html` file in any modern web browser:
 
 ```bash
 git clone https://github.com/your-username/ShipDecKK.git
 cd ShipDecKK
-# Open Home.html in your default browser (on Windows: start Home.html, on macOS: open Home.html)
+# Open index.html in your default browser (on Windows: start index.html, on macOS: open index.html)
 ```
