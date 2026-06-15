@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>ShipDecKK | Subscribe</title>
+</head>
+<body class="subscribe-page">
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="logo">ShipDec<span>KK</span></div>
+
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="./Home.html">Home</a></li>
+                    <li><a href="./Gallery.html">Gallery</a></li>
+                    <li><a href="./Services.html">Services</a></li>
+                    <li><a href="./AboutUs.html">About Us</a></li>
+                    <li><a href="./Subscribe.html" class="selected">Subscribe</a></li>
+                    <li><a href="#contact" class="btn">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Stay <span class="highlight-blue">Connected</span></h1>
+            <p>Subscribe to our newsletter for exclusive maritime insights, new vessel announcements, and industry updates. </p>
+        </div>
+    </section>
+
+    <!-- Subscription Form -->
+    <section class="form-section">
+        <h3>Subscribe To Our Newsletter</h3>
+        <p>Join thousands of maritime enthusiasts and industry professionals who recieve our regular updates.</p>
+        
+        <div class="form-wrapper">
+            <form id="subscribe-form" method="GET">
+                <div class="input-group">
+                    <label>Full Name*</label>
+                    <input type="text" name="name" id="name" placeholder="Enter your full name">
+                    <span class="error" id="error-name"></span>
+                </div>
+   
+                <div class="input-group">
+                    <label>Email*</label>
+                    <input type="email" name="email" id="email" placeholder="e.g. you@example.com">
+                    <span class="error" id="error-email"></span>
+                </div>
+   
+                <div class="input-group">
+                    <label>Phone Number*</label>
+                    <input type="tel" name="number" id="number" placeholder="Enter your phone number">
+                    <span class="error" id="error-number"></span>
+                </div>
+   
+                <div class="input-row">
+                    <div class="input-group small">
+                        <label>Date Of Birth*</label>
+                        <input type="date" name="birthday" id="birthday">
+                        <span class="error" id="error-birthday"></span>
+                    </div>
+   
+                    <div class="input-group small">
+                        <label>Interest(s)*</label>
+                        <select name="interest" id="interest">
+                            <option value="none">Select Area(s) Of Interest</option>
+                            <option value="yacht">Luxury Yachts</option>
+                            <option value="cargo">Cargo Ships</option>
+                            <option value="liner">Cruise Liners</option>
+                            <option value="all">All of the above</option>
+                        </select>
+                        <span class="error" id="error-interest"></span>
+                    </div>
+                </div>
+            
+
+                <div class="button-group">
+                    <button type="reset" class="button reset-btn" onclick="resetForm()">Clear Form</button>
+                    <button type="button" class="button submit-btn" onclick="validateAll()">Subscribe Now</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="newsletter-benefits">
+        <h2>Newsletter <span class="highlight">Benefits</span></h2>
+
+        <div class="benefit-cards">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="Assets/Exclusive-Updates.svg" alt="Updates Icon">
+                </div>
+                <h3>Exclusive Updates</h3>
+                <p>Be the first to know about new vessel arrivals, special offerings, and limited-time promotions before they're publicly announced.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="Assets/Industry-Insights.svg" alt="Insights Icon">
+                </div>
+                <h3>Industry Insights</h3>
+                <p>Gain valuable perspectives on maritime trends, technological innovations, and market developments from our industry experts.</p>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <img src="Assets/Special-Invitations.svg" alt="Invitations Icon">
+                </div>
+                <h3>Special Invitations</h3>
+                <p>Receive exclusive invitations to ShipDecKK events, vessel launches, maritime expos, and private showcases around the world.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>ShipDec<span>KK</span></h4>
+                <p>Leading ship dealership specializing in high-end yachts, cargo ships, and luxury liners.</p>
+            </div>
+
+            <div class="footer-column">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="./Home.html">Home</a></li>
+                    <li><a href="./Gallery.html">Gallery</a></li>
+                    <li><a href="./Services.html">Services</a></li>
+                    <li><a href="./AboutUs.html">About Us</a></li>
+                    <li><a href="./Subscribe.html">Subscribe</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="./Services.html#ship-sales">Ship Sales</a></li>
+                    <li><a href="./Services.html#maintenance">Maintenance</a></li>
+                    <li><a href="./Services.html#insurance">Insurance</a></li>
+                    <li><a href="./Services.html#financing">Financing</a></li>
+                    <li><a href="./Services.html#custom-design">Custom Design</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h5>Contact Us</h5>
+                <p>
+                    📞 +62-812-6602-9266<br>
+                    📧 info@shipdeckk.com<br>
+                    📍 21 West Jalur Sutera St., Panunggangan, Pinang District, Tangerang, Banten 15143, Indonesia
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShipDecKK. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
